@@ -1,0 +1,34 @@
+{
+  "name": "customer-management-app",
+  "version": "1.0.0",
+  "description": "Full-stack Customer & Address Management Application",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server:dev\" \"npm run client\"",
+    "server:dev": "cd server && npm run dev",
+    "build": "cd client && npm run build",
+    "test": "cd client && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "keywords": [
+    "react",
+    "nodejs",
+    "express",
+    "sqlite",
+    "customer-management",
+    "crud",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
+
